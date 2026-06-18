@@ -24,7 +24,6 @@
       <a class="nav-link" href="#gallery">Галерея</a>
       <a class="nav-link" href="#news">Devlog</a>
       <a class="nav-link" href="#team">Команда</a>
-      <a class="nav-link" href="#roadmap">Roadmap</a>
       <a class="nav-link" href="#faq">FAQ</a>
     </div>
   </div>
@@ -76,7 +75,7 @@
     <!-- CTA -->
     <div class="hero-cta">
       <button class="btn btn-primary"
-        onclick="document.querySelector('#subscribe').scrollIntoView({behavior:'smooth'})">
+        onclick="document.querySelector('#news').scrollIntoView({behavior:'smooth'})">
         <i class="ti ti-bell" aria-hidden="true"></i>
         Следить за новостями
       </button>
@@ -127,16 +126,6 @@
   </div>
 </section>
 
-<!-- ─── Roadmap ─── -->
-<section id="roadmap">
-  <div class="container">
-    <div class="section-eyebrow">Roadmap</div>
-    <h2 class="section-title">Этапы разработки</h2>
-    <p class="section-sub">Что готово, что в работе, что впереди</p>
-    <div class="roadmap-list" id="roadmap-list"></div>
-  </div>
-</section>
-
 <!-- ─── FAQ ─── -->
 <section id="faq">
   <div class="container">
@@ -144,24 +133,6 @@
     <h2 class="section-title">Часто задаваемые вопросы</h2>
     <p class="section-sub">Коротко о главном</p>
     <div class="faq-list" id="faq-list"></div>
-  </div>
-</section>
-
-<!-- ─── Подписка ─── -->
-<section id="subscribe">
-  <div class="container">
-    <div class="subscribe-box">
-      <h2>Узнай первым о релизе</h2>
-      <p>Оставь email — пришлём письмо в день выхода</p>
-      <div class="email-row">
-        <input class="email-input" type="email" placeholder="твой@email.com"
-               id="email-input" aria-label="Email для подписки" />
-        <button class="btn btn-primary" onclick="handleSubscribe()">
-          <i class="ti ti-send" aria-hidden="true"></i> Подписаться
-        </button>
-      </div>
-      <p id="subscribe-msg" style="margin-top:12px;font-size:13px;min-height:18px;"></p>
-    </div>
   </div>
 </section>
 
@@ -318,25 +289,6 @@ G.team.forEach(member => {
   $('team-grid').appendChild(card);
 });
 
-/* ── roadmap ── */
-const rmLabels = { done:'Готово', active:'В процессе' };
-G.roadmap.forEach((step, i) => {
-  const isLast = i === G.roadmap.length - 1;
-  const badge  = step.status === 'todo' ? step.date : rmLabels[step.status];
-  const row    = el('div','rm-row');
-  row.innerHTML = `
-    <div class="rm-spine">
-      <div class="rm-dot ${step.status}"></div>
-      ${!isLast ? '<div class="rm-line"></div>' : ''}
-    </div>
-    <div class="rm-content">
-      <div class="rm-title">${step.title}</div>
-      <div class="rm-desc">${step.desc}</div>
-      <span class="rm-badge ${step.status}">${badge}</span>
-    </div>`;
-  $('roadmap-list').appendChild(row);
-});
-
 /* ── FAQ ── */
 G.faq.forEach(item => {
   const div = el('div','faq-item');
@@ -359,22 +311,6 @@ $('footer-copy').textContent = `© ${new Date().getFullYear()} ${G.studio.name} 
   a.textContent = label;
   $('footer-links').appendChild(a);
 });
-
-/* ── подписка ── */
-function handleSubscribe() {
-  const input = $('email-input');
-  const msg   = $('subscribe-msg');
-  const email = input.value.trim();
-  if (!email || !email.includes('@')) {
-    msg.style.color = 'var(--c-accent-2)';
-    msg.textContent = 'Введи корректный email.';
-    return;
-  }
-  msg.style.color = '#5cb87a';
-  msg.textContent = `Записали! Пришлём на ${email} когда выйдет.`;
-  input.value = '';
-}
-$('email-input').addEventListener('keydown', e => { if(e.key==='Enter') handleSubscribe(); });
 </script>
 </body>
 </html>

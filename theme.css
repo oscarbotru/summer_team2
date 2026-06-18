@@ -7,35 +7,37 @@
 @import url('https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:wght@400;500&display=swap');
 
 :root {
-  /* --- Основная палитра --- */
-  --c-bg:         #0e0c0a;   /* фон страницы */
-  --c-surface:    #181410;   /* карточки */
-  --c-surface-2:  #201c18;   /* вложенные поверхности */
+  /* --- Основная палитра: чёрный, фиолетовый, синий --- */
+  --c-bg:         #08080c;   /* фон страницы */
+  --c-surface:    #101018;   /* карточки */
+  --c-surface-2:  #161622;   /* вложенные поверхности */
   --c-border:     #ffffff0f;
   --c-border-mid: #ffffff1e;
 
-  /* --- Акцент (меняй под стиль игры) --- */
-  --c-accent:     #e8612a;   /* оранжево-красный — огонь, энергия */
-  --c-accent-dim: #e8612a18;
-  --c-accent-2:   #f0b429;   /* янтарный — второй акцент */
+  /* --- Акцент --- */
+  --c-accent:     #9333ea;   /* фиолетовый */
+  --c-accent-dim: #9333ea22;
+  --c-accent-2:   #3b82f6;   /* синий */
 
   /* --- Текст --- */
-  --c-text:       #f0ece6;
-  --c-text-mid:   #8a8078;
-  --c-text-dim:   #4a453f;
+  --c-text:       #ece8f4;
+  --c-text-mid:   #8888a8;
+  --c-text-dim:   #484860;
 
   /* --- Roadmap --- */
-  --c-done:       #5cb87a;
-  --c-done-bg:    #5cb87a14;
-  --c-active:     #e8612a;
-  --c-active-bg:  #e8612a18;
-  --c-todo:       #4a453f;
+  --c-done:       #3b82f6;
+  --c-done-bg:    #3b82f614;
+  --c-active:     #9333ea;
+  --c-active-bg:  #9333ea22;
+  --c-todo:       #484860;
   --c-todo-bg:    #ffffff08;
 
   /* --- Теги новостей --- */
-  --c-tag-gameplay-bg: #e8612a18; --c-tag-gameplay-fg: #e8612a;
-  --c-tag-арт-bg:      #f0b42918; --c-tag-арт-fg:      #f0b429;
-  --c-tag-апдейт-bg:   #5cb87a18; --c-tag-апдейт-fg:   #5cb87a;
+  --c-tag-gameplay-bg: #9333ea22; --c-tag-gameplay-fg: #9333ea;
+  --c-tag-арт-bg:      #3b82f622; --c-tag-арт-fg:      #3b82f6;
+  --c-tag-апдейт-bg:   #6366f122; --c-tag-апдейт-fg:   #6366f1;
+  --c-tag-сайт-bg:     #3b82f622; --c-tag-сайт-fg:     #3b82f6;
+  --c-tag-релиз-bg:    #9333ea22; --c-tag-релиз-fg:    #9333ea;
 
   /* --- Шрифты --- */
   --font-display: 'Syne', sans-serif;

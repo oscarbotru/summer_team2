@@ -255,6 +255,8 @@ section:last-of-type { border-bottom: none; }
 .tag-геймплей { background: var(--c-tag-gameplay-bg); color: var(--c-tag-gameplay-fg); }
 .tag-арт      { background: var(--c-tag-арт-bg);      color: var(--c-tag-арт-fg); }
 .tag-апдейт   { background: var(--c-tag-апдейт-bg);   color: var(--c-tag-апдейт-fg); }
+.tag-сайт     { background: var(--c-tag-сайт-bg);     color: var(--c-tag-сайт-fg); }
+.tag-релиз    { background: var(--c-tag-релиз-bg);    color: var(--c-tag-релиз-fg); }
 
 .news-title { font-size: 14px; font-weight: 500; color: var(--c-text); margin-bottom: 4px; }
 .news-text  { font-size: 13px; color: var(--c-text-mid); line-height: 1.55; }
