@@ -9,6 +9,7 @@ const GAME_CONFIG = {
   /* ---------- Студия & игра ---------- */
   studio: {
     name: "FM Studio LLC",
+    logo: "./drawing_1.svg",
     course: "Курс «Геймдев» · 2026",
     links: {
       itchio:  "#",
@@ -52,32 +53,38 @@ const GAME_CONFIG = {
 
   /* ---------- Команда ---------- */
   team: [
-    { initials: "АК", name: "Алина К.",  role: "Геймдизайн",      links: { github: "#", twitter: "#" } },
-    { initials: "МС", name: "Михаил С.", role: "Программирование", links: { github: "#" } },
-    { initials: "ДВ", name: "Дарья В.",  role: "2D-арт / UI",      links: { instagram: "#" } },
-    { initials: "ИП", name: "Иван П.",   role: "Левелдизайн",      links: { github: "#" } },
-    { initials: "НО", name: "Настя О.",  role: "Звук / Музыка",    links: { soundcloud: "#" } },
-    { initials: "ЭМ", name: "Эмиль М.",  role: "Backend / Инфра",  links: { github: "#" } },
+    { initials: "МА", name: "Максим", role: "Геймдизайн",       links: { github: "#" } },
+    { initials: "МК", name: "Максим", role: "Программирование", links: { github: "#" } },
+    { initials: "Д",  name: "Дима",   role: "2D-арт / UI",      links: { instagram: "#" } },
+    { initials: "Ж",  name: "Женя",   role: "Левелдизайн",      links: { github: "#" } },
+    { initials: "Ф",  name: "Федя",   role: "Звук / Музыка",    links: { soundcloud: "#" } },
+    { initials: "МИ", name: "Миша",   role: "Backend / Инфра",  links: { github: "#" } },
   ],
 
   /* ---------- Новости / Devlog ---------- */
   news: [
     {
-      date:  "2026-06-15",
+      date:  "2026-06-19",
       tag:   "Релиз",
       title: "Игра протестирована и готова к установкам",
       text:  "Финальное тестирование пройдено — Minecraft jump готова к скачиванию и установке.",
     },
     {
-      date:  "2026-06-05",
+      date:  "2026-06-17",
       tag:   "Апдейт",
-      title: "Сделали призы",
-      text:  "Добавили систему наград и призов за рекорды и достижения в игре.",
+      title: "Анонс цен — 200 динар",
+      text:  "Объявили стоимость игры и условия раннего доступа.",
+    },
+    {
+      date:  "2026-06-15",
+      tag:   "Апдейт",
+      title: "Система наград и призов",
+      text:  "Добавили награды и призы за рекорды и достижения в игре.",
     },
     {
       date:  "2026-05-20",
       tag:   "Сайт",
-      title: "Появились отзывы критиков",
+      title: "Появились отзывы критиков. Игра прикольная! Второй уровень немного сложный",
       text:  "На сайте открыт раздел с отзывами игровых критиков и первыми оценками.",
     },
     {
@@ -85,12 +92,6 @@ const GAME_CONFIG = {
       tag:   "Сайт",
       title: "Появился раздел «Как играть / Правила»",
       text:  "Опубликовали инструкцию по управлению и правила прохождения уровней.",
-    },
-    {
-      date:  "2026-04-10",
-      tag:   "Апдейт",
-      title: "Анонсы цен",
-      text:  "Объявили стоимость игры и условия раннего доступа.",
     },
     {
       date:  "2026-03-01",
@@ -109,12 +110,11 @@ const GAME_CONFIG = {
   /* ---------- Галерея ---------- */
   // src: путь к файлу или null (покажет плейсхолдер)
   gallery: [
-    { src: "https://gothic.thqnordic.com/_next/image?url=%2Fgame-sites%2Fgothic%2Feditions%2Fstandard-edition.png&w=3840&q=75", caption: "Карта галактики" },
-    { src: "https://i.redd.it/all-concept-art-from-minecraft-live-2021-in-full-quality-v0-ib4j1jt98wt71.jpg?width=4096&format=pjpg&auto=webp&s=a0abd33ba4fc6a2e6cf2ca4a458fdd334a2ff731", caption: "Бой с боссом" },
-    { src: "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2023/02/minecraft-promo-art.jpg", caption: "Концепт-арт" },
-    { src: null, caption: "Инвентарь" },
-    { src: null, caption: "Планеты" },
-    { src: null, caption: "UI / HUD" },
+    { src: "./assets/photo_1_2026-06-19_08-53-48.jpg", caption: "Скриншот игры на закате" },
+    { src: "./assets/photo_2_2026-06-19_08-53-48.jpg", caption: "Главное меню — Start Game" },
+    { src: "./assets/photo_3_2026-06-19_08-53-48.jpg", caption: "Подсказка: You need to jump!" },
+    { src: "./assets/photo_4_2026-06-19_08-53-48.jpg", caption: "Бой с пауком" },
+    { src: "./assets/photo_5_2026-06-19_08-53-48.jpg", caption: "Прыжок над зомби" },
   ],
 
   /* ---------- FAQ ---------- */

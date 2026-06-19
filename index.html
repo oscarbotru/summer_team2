@@ -166,7 +166,11 @@ document.title = `${G.game.title} — ${G.studio.name}`;
 $('page-desc').content = G.game.description;
 
 /* ── nav ── */
-$('nav-mark').textContent = G.studio.name[0];
+if (G.studio.logo) {
+  $('nav-mark').innerHTML = `<img src="${G.studio.logo}" alt="" class="nav-logo-img">`;
+} else {
+  $('nav-mark').textContent = G.studio.name[0];
+}
 $('nav-studio').textContent = G.studio.name;
 
 /* ── hero ── */

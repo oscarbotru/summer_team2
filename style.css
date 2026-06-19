@@ -20,7 +20,8 @@ section:last-of-type { border-bottom: none; }
 .nav-inner {
   max-width: var(--max-w); margin: 0 auto;
   display: flex; align-items: center; justify-content: space-between;
-  height: 52px;
+  min-height: 52px;
+  padding: 12px 0;
 }
 .nav-logo {
   font-family: var(--font-display); font-size: 13px; font-weight: 800;
@@ -28,10 +29,16 @@ section:last-of-type { border-bottom: none; }
   letter-spacing: 0.02em;
 }
 .nav-logo-mark {
-  width: 22px; height: 22px; border-radius: 5px;
-  background: var(--c-accent);
+  width: 112px; height: 112px; border-radius: 8px;
+  background: var(--c-surface-2);
   display: flex; align-items: center; justify-content: center;
   font-size: 11px; color: #fff; font-weight: 800;
+  overflow: hidden; flex-shrink: 0;
+}
+.nav-logo-mark:not(:has(.nav-logo-img)) { background: var(--c-accent); }
+.nav-logo-img {
+  width: 100%; height: 100%;
+  object-fit: contain; display: block;
 }
 .nav-links { display: flex; gap: 28px; }
 .nav-link { font-size: 13px; color: var(--c-text-mid); transition: color 0.15s; }
