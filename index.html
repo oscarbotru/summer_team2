@@ -49,7 +49,7 @@
     <!-- Таймер -->
     <div class="timer-wrap">
       <div class="timer-label-top" id="timer-label"></div>
-      <div class="timer">
+      <div class="timer" id="timer">
         <div class="timer-cell">
           <div class="timer-num" id="t-days">00</div>
           <div class="timer-unit">дней</div>
@@ -69,6 +69,10 @@
           <div class="timer-num" id="t-secs">00</div>
           <div class="timer-unit">секунд</div>
         </div>
+      </div>
+      <div class="timer-release" id="timer-release" hidden>
+        <div class="timer-release-title">Поздравляем с релизом!</div>
+        <p class="timer-release-text" id="timer-release-text"></p>
       </div>
     </div>
 
@@ -205,11 +209,25 @@ G.game.platforms.forEach(p => {
 
 /* ── таймер ── */
 const releaseDate = parseDate(G.release.date);
-$('timer-label').textContent =
-  `${G.release.label} · ${releaseDate.toLocaleDateString('ru-RU',{day:'numeric',month:'long',year:'numeric'})}`;
+const timerEl = $('timer');
+const releaseEl = $('timer-release');
+let timerId;
+
+function showReleaseCelebration() {
+  timerEl.hidden = true;
+  releaseEl.hidden = false;
+  $('timer-label').textContent = 'Релиз состоялся';
+  $('timer-release-text').textContent =
+    `${G.game.title} уже доступна — скачивай и играй!`;
+  if (timerId) clearInterval(timerId);
+}
 
 function tick() {
   let diff = Math.max(0, Math.floor((releaseDate - new Date()) / 1000));
+  if (diff === 0) {
+    showReleaseCelebration();
+    return;
+  }
   const d = Math.floor(diff/86400); diff %= 86400;
   const h = Math.floor(diff/3600);  diff %= 3600;
   const m = Math.floor(diff/60);
@@ -220,7 +238,10 @@ function tick() {
   $('t-mins').textContent  = p(m);
   $('t-secs').textContent  = p(s);
 }
-tick(); setInterval(tick, 1000);
+$('timer-label').textContent =
+  `${G.release.label} · ${releaseDate.toLocaleDateString('ru-RU',{day:'numeric',month:'long',year:'numeric'})}`;
+tick();
+timerId = setInterval(tick, 1000);
 
 /* ── галерея ── */
 G.gallery.forEach(item => {

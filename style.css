@@ -149,6 +149,28 @@ section:last-of-type { border-bottom: none; }
   color: var(--c-border-mid); padding-bottom: 14px;
   flex-shrink: 0;
 }
+.timer-release {
+  display: inline-block;
+  background: var(--c-surface);
+  border: 1px solid var(--c-border-mid);
+  border-radius: var(--radius-lg);
+  padding: 22px 36px;
+  text-align: center;
+}
+.timer-release[hidden] { display: none; }
+.timer-release-title {
+  font-family: var(--font-display);
+  font-size: 26px;
+  font-weight: 800;
+  color: #fff;
+  line-height: 1.2;
+}
+.timer-release-text {
+  margin: 10px 0 0;
+  font-size: 14px;
+  color: var(--c-text-dim);
+  line-height: 1.5;
+}
 
 /* ─── Кнопки ─── */
 
